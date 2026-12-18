@@ -1,0 +1,31 @@
+.MODEL SMALL
+.STACK 100H
+.CODE
+main PROC
+ MOV AX,CS
+ MOV DS,AX
+ LEA DX,handler
+ MOV AX,2504H
+ INT 21H
+ MOV AX,7FFFH
+ ADD AX,1
+ INTO
+ MOV AX,4C00H
+ INT 21H
+main ENDP
+handler PROC FAR
+ PUSH AX
+ PUSH DX
+ PUSH DS
+ MOV AX,CS
+ MOV DS,AX
+ LEA DX,msg
+ MOV AH,09H
+ INT 21H
+ POP DS
+ POP DX
+ POP AX
+ IRET
+handler ENDP
+msg DB 0DH,0AH,'Overflow detected!',0DH,0AH,'$'
+END main

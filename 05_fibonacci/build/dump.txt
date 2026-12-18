@@ -1,0 +1,322 @@
+dumpbin /disasm excerpt around main (Debug x64). Full listing too long, kept main neighbourhood for comparison.
+
+@ILT+6105(??$parse_floating_point_possible_nan_is_ind@_WV?$input_adapter_character_source@V?$stream_input_adapter@_W@__crt_stdio_input@@@__crt_strtox@@@__crt_strtox@@YA_NAEA_WAEAV?$input_adapter_character_source@V?$stream_input_adapter@_W@__crt_stdio_input@@@0@@Z):
+  00000001400027DE: E9 35 01 05 00     jmp         ??$parse_floating_point_possible_nan_is_ind@_WV?$input_adapter_character_source@V?$stream_input_adapter@_W@__crt_stdio_input@@@__crt_strtox@@@__crt_strtox@@YA_NAEA_WAEAV?$input_adapter_character_source@V?$stream_input_adapter@_W@__crt_stdio_input@@@0@@Z
+@ILT+6110(??$tcsnlen@AEBQEBDAEB_K@?$__crt_char_traits@D@@SA_KAEBQEBDAEB_K@Z):
+  00000001400027E3: E9 CC 4C 05 00     jmp         ??$tcsnlen@AEBQEBDAEB_K@?$__crt_char_traits@D@@SA_KAEBQEBDAEB_K@Z
+@ILT+6115(__acrt_MultiByteToWideChar):
+  00000001400027E8: E9 7F D2 07 00     jmp         __acrt_MultiByteToWideChar
+@ILT+6120(_umatherr):
+  00000001400027ED: E9 6E 27 09 00     jmp         _umatherr
+@ILT+6125(abort):
+  00000001400027F2: E9 3D 5D 06 00     jmp         abort
+@ILT+6130(?detach@?$__crt_unique_heap_ptr@U__crt_lowio_handle_data@@U__crt_internal_free_policy@@@@QEAAPEAU__crt_lowio_handle_data@@XZ):
+  00000001400027F7: E9 64 E9 07 00     jmp         ?detach@?$__crt_unique_heap_ptr@U__crt_lowio_handle_data@@U__crt_internal_free_policy@@@@QEAAPEAU__crt_lowio_handle_data@@XZ
+@ILT+6135(?type_case_a@?$output_processor@_WV?$stream_output_adapter@_W@__crt_stdio_output@@V?$positional_parameter_base@_WV?$stream_output_adapter@_W@__crt_stdio_output@@@2@@__crt_stdio_output@@AEAA_NXZ):
+  00000001400027FC: E9 97 FB 03 00     jmp         ?type_case_a@?$output_processor@_WV?$stream_output_adapter@_W@__crt_stdio_output@@V?$positional_parameter_base@_WV?$stream_output_adapter@_W@__crt_stdio_output@@@2@@__crt_stdio_output@@AEAA_NXZ
+@ILT+6140(?isUDTThunk@DName@@QEBAHXZ):
+  0000000140002801: E9 76 4D 01 00     jmp         ?isUDTThunk@DName@@QEBAHXZ
+@ILT+6145(?get_current_state_index2@__crt_state_management@@YA_KXZ):
+  0000000140002806: E9 65 E1 06 00     jmp         ?get_current_state_index2@__crt_state_management@@YA_KXZ
+@ILT+6150(__GSHandlerCheck_SEH):
+  000000014000280B: E9 08 30 09 00     jmp         __GSHandlerCheck_SEH
+@ILT+6155(?state_case_normal_common@?$output_processor@_WV?$string_output_adapter@_W@__crt_stdio_output@@V?$format_validation_base@_WV?$string_output_adapter@_W@__crt_stdio_output@@@2@@__crt_stdio_output@@AEAA_NXZ):
+  0000000140002810: E9 4F 65 03 00     jmp         ?state_case_normal_common@?$output_processor@_WV?$string_output_adapter@_W@__crt_stdio_output@@V?$format_validation_base@_WV?$string_output_adapter@_W@__crt_stdio_output@@@2@@__crt_stdio_output@@AEAA_NXZ
+@ILT+6160(?type_case_c@?$output_processor@DV?$stream_output_adapter@D@__crt_stdio_output@@V?$format_validation_base@DV?$stream_output_adapter@D@__crt_stdio_output@@@2@@__crt_stdio_output@@AEAA_NXZ):
+  0000000140002815: E9 4E 0B 04 00     jmp         ?type_case_c@?$output_processor@DV?$stream_output_adapter@D@__crt_stdio_output@@V?$format_validation_base@DV?$stream_output_adapter@D@__crt_stdio_output@@@2@@__crt_stdio_output@@AEAA_NXZ
+@ILT+6165(__acrt_uninitialize_locale):
+  000000014000281A: E9 FD 2F 06 00     jmp         __acrt_uninitialize_locale
+@ILT+6170(??$peek_va_arg@PEAUansi_string@?1??type_case_Z@?$output_processor@_WV?$string_output_adapter@_W@__crt_stdio_output@@V?$positional_parameter_base@_WV?$string_output_adapter@_W@__crt_stdio_output@@@2@@__crt_stdio_output@@AEAA_NXZ@@__crt_stdio_output@@YAPEAUansi_string@?1??type_case_Z@?$output_processor@_WV?$string_output_adapter@_W@__crt_stdio_output@@V?$positional_parameter_base@_WV?$string_output_adapter@_W@__crt_stdio_output@@@2@@0@AEAA_NXZ@PEAD@Z):
+  000000014000281F: E9 58 44 02 00     jmp         ??$peek_va_arg@PEAUansi_string@?1??type_case_Z@?$output_processor@_WV?$string_output_adapter@_W@__crt_stdio_output@@V?$positional_parameter_base@_WV?$string_output_adapter@_W@__crt_stdio_output@@@2@@__crt_stdio_output@@AEAA_NXZ@@__crt_stdio_output@@YAPEAUansi_string@?1??type_case_Z@?$output_processor@_WV?$string_output_adapter@_W@__crt_stdio_output@@V?$positional_parameter_base@_WV?$string_output_adapter@_W@__crt_stdio_output@@@2@@0@AEAA_NXZ@PEAD@Z
+@ILT+6175(??0<lambda_a9f975f7e8316be0241b8392d74a98d8>@@QEAA@AEAV?$input_adapter_character_source@V?$string_input_adapter@_W@__crt_stdio_input@@@__crt_strtox@@AEA_WAEA_K@Z):
+  0000000140002824: E9 F3 4F 05 00     jmp         ??0<lambda_a9f975f7e8316be0241b8392d74a98d8>@@QEAA@AEAV?$input_adapter_character_source@V?$string_input_adapter@_W@__crt_stdio_input@@@__crt_strtox@@AEA_WAEA_K@Z
+@ILT+6180(main):
+  0000000140002829: E9 C2 5F 00 00     jmp         main
+@ILT+6185(??$get_or_create_environment_nolock@$$V@?$__crt_char_traits@D@@SAPEAPEADXZ):
+  000000014000282E: E9 01 E4 07 00     jmp         ??$get_or_create_environment_nolock@$$V@?$__crt_char_traits@D@@SAPEAPEADXZ
+@ILT+6190(??$extract_argument_from_va_list@_J_J@?$positional_parameter_base@DV?$string_output_adapter@D@__crt_stdio_output@@@__crt_stdio_output@@IEAA_NAEA_J@Z):
+  0000000140002833: E9 50 25 02 00     jmp         ??$extract_argument_from_va_list@_J_J@?$positional_parameter_base@DV?$string_output_adapter@D@__crt_stdio_output@@@__crt_stdio_output@@IEAA_NAEA_J@Z
+@ILT+6195(??$parse_integer_from_string@JD$$T@__crt_strtox@@YAJQEBD$$THQEAU__crt_locale_pointers@@@Z):
+  0000000140002838: E9 A3 77 06 00     jmp         ??$parse_integer_from_string@JD$$T@__crt_strtox@@YAJQEBD$$THQEAU__crt_locale_pointers@@@Z
+@ILT+6200(?get_flags@__crt_stdio_stream@@QEBAJXZ):
+  000000014000283D: E9 4E BE 01 00     jmp         ?get_flags@__crt_stdio_stream@@QEBAJXZ
+@ILT+6205(??$write_multiple_characters@V?$string_output_adapter@D@__crt_stdio_output@@D@__crt_stdio_output@@YAXAEBV?$string_output_adapter@D@0@DHQEAHAEAV__crt_cached_ptd_host@@@Z):
+  0000000140002842: E9 01 DB 02 00     jmp         ??$write_multiple_characters@V?$string_output_adapter@D@__crt_stdio_output@@D@__crt_stdio_output@@YAXAEBV?$string_output_adapter@D@0@DHQEAHAEAV__crt_cached_ptd_host@@@Z
+@ILT+6210(??1?$input_adapter_character_source@V?$stream_input_adapter@D@__crt_stdio_input@@@__crt_strtox@@QEAA@XZ):
+  0000000140002847: E9 28 56 05 00     jmp         ??1?$input_adapter_character_source@V?$stream_input_adapter@D@__crt_stdio_input@@@__crt_strtox@@QEAA@XZ
+@ILT+6215(quick_exit):
+  000000014000284C: E9 AB 1F 06 00     jmp         quick_exit
+@ILT+6220(_register_thread_local_exe_atexit_callback):
+  0000000140002851: E9 4E 1F 06 00     jmp         _register_thread_local_exe_atexit_callback
+@ILT+6225(??$type_case_integer_parse_into_buffer@I$09@?$output_processor@DV?$stream_output_adapter@D@__crt_stdio_output@@V?$positional_parameter_base@DV?$stream_output_adapter@D@__crt_stdio_output@@@2@@__crt_stdio_output@@AEAAXI_N@Z):
+  0000000140002856: E9 8D AC 02 00     jmp         ??$type_case_integer_parse_into_buffer@I$09@?$output_processor@DV?$stream_output_adapter@D@__crt_stdio_output@@V?$positional_parameter_base@DV?$stream_output_adapter@D@__crt_stdio_output@@@2@@__crt_stdio_output@@AEAAXI_N@Z
+@ILT+6230(ceil):
+  000000014000285B: E9 20 EB 08 00     jmp         ceil
+@ILT+6235(_fileno):
+  0000000140002860: E9 53 C5 06 00     jmp         _fileno
+@ILT+6240(?secure_buffers@?$input_processor@DV?$stream_input_adapter@D@__crt_stdio_input@@@__crt_stdio_input@@AEBA_NXZ):
+  0000000140002865: E9 8E E1 05 00     jmp         ?secure_buffers@?$input_processor@DV?$stream_input_adapter@D@__crt_stdio_input@@@__crt_stdio_input@@AEBA_NXZ
+@ILT+6245(?set_app_type@__scrt_main_policy@@SAXXZ):
+  000000014000286A: E9 81 67 00 00     jmp         ?set_app_type@__scrt_main_policy@@SAXXZ
+@ILT+6250(?doUnderScore@UnDecorator@@QEAAHXZ):
+  000000014000286F: E9 18 B8 00 00     jmp         ?doUnderScore@UnDecorator@@QEAAHXZ
+@ILT+6255(??$parse_integer_from_string@_JD$$T@__crt_strtox@@YA_JQEBD$$THQEAU__crt_locale_pointers@@@Z):
+  0000000140002874: E9 3F 79 06 00     jmp         ??$parse_integer_from_string@_JD$$T@__crt_strtox@@YA_JQEBD$$THQEAU__crt_locale_pointers@@@Z
+@ILT+6260(?write_string@?$string_output_adapter@D@__crt_stdio_output@@QEBAXQEBDHQEAHAEAV__crt_cached_ptd_host@@@Z):
+  0000000140002879: E9 1A 81 04 00     jmp         ?write_string@?$string_output_adapter@D@__crt_stdio_output@@QEBAXQEBDHQEAHAEAV__crt_cached_ptd_host@@@Z
+@ILT+6265(??0__crt_stdio_stream@@QEAA@XZ):
+  000000014000287E: E9 01 E4 08 00     jmp         ??0__crt_stdio_stream@@QEAA@XZ
+@ILT+6270(__acrt_LCMapStringA):
+  0000000140002883: E9 D4 BD 08 00     jmp         __acrt_LCMapStringA
+@ILT+6275(?scan_optional_wide_modifier@?$format_string_parser@_W@__crt_stdio_input@@AEAAXXZ):
+  0000000140002888: E9 7F DC 05 00     jmp         ?scan_optional_wide_modifier@?$format_string_parser@_W@__crt_stdio_input@@AEAAXXZ
+@ILT+6280(_isdigit_l):
+  000000014000288D: E9 EE 46 07 00     jmp         _isdigit_l
+@ILT+6285(??$extract_argument_from_va_list@U_CRT_DOUBLE@@U1@@?$standard_base@DV?$string_output_adapter@D@__crt_stdio_output@@@__crt_stdio_output@@IEAA_NAEAU_CRT_DOUBLE@@@Z):
+  0000000140002892: E9 49 23 02 00     jmp         ??$extract_argument_from_va_list@U_CRT_DOUBLE@@U1@@?$standard_base@DV?$string_output_adapter@D@__crt_stdio_output@@@__crt_stdio_output@@IEAA_NAEAU_CRT_DOUBLE@@@Z
+@ILT+6290(_getmbcp):
+  0000000140002897: E9 F8 C8 07 00     jmp         _getmbcp
+@ILT+6295(?has_any_buffer@__crt_stdio_stream@@QEBA_NXZ):
+  000000014000289C: E9 D7 EA 06 00     jmp         ?has_any_buffer@__crt_stdio_stream@@QEBA_NXZ
+@ILT+6300(?state_case_normal_common@?$output_processor@_WV?$stream_output_adapter@_W@__crt_stdio_output@@V?$format_validation_base@_WV?$stream_output_adapter@_W@__crt_stdio_output@@@2@@__crt_stdio_output@@AEAA_NXZ):
+  00000001400028A1: E9 62 63 03 00     jmp         ?state_case_normal_common@?$output_processor@_WV?$stream_output_adapter@_W@__crt_stdio_output@@V?$format_validation_base@_WV?$stream_output_adapter@_W@__crt_stdio_output@@@2@@__crt_stdio_output@@AEAA_NXZ
+@ILT+6305(iscntrl):
+  00000001400028A6: E9 35 53 07 00     jmp         iscntrl
+@ILT+6310(?type_case_u@?$output_processor@DV?$string_output_adapter@D@__crt_stdio_output@@V?$standard_base@DV?$string_output_adapter@D@__crt_stdio_output@@@2@@__crt_stdio_output@@AEAA_NXZ):
+  00000001400028AB: E9 28 37 04 00     jmp         ?type_case_u@?$output_processor@DV?$string_output_adapter@D@__crt_stdio_output@@V?$standard_base@DV?$string_output_adapter@D@__crt_stdio_output@@@2@@__crt_stdio_output@@AEAA_NXZ
+@ILT+6315(__acrt_GetStringTypeW):
+  00000001400028B0: E9 37 98 08 00     jmp         __acrt_GetStringTypeW
+@ILT+6320(__crt_debugger_hook):
+  00000001400028B5: E9 CE 6E 00 00     jmp         __crt_debugger_hook
+@ILT+6325(?isComArray@DName@@QEBAHXZ):
+  00000001400028BA: E9 59 4C 01 00     jmp         ?isComArray@DName@@QEBAHXZ
+@ILT+6330(__acrt_AppPolicyGetShowDeveloperDiagnosticInternal):
+  00000001400028BF: E9 80 A7 06 00     jmp         __acrt_AppPolicyGetShowDeveloperDiagnosticInternal
+@ILT+6335(?set@?$scanset_buffer@E@__crt_stdio_input@@QEAAXE@Z):
+  00000001400028C4: E9 4F E1 05 00     jmp         ?set@?$scanset_buffer@E@__crt_stdio_input@@QEAAXE@Z
+@ILT+6340(malloc):
+  00000001400028C9: E9 F2 5A 06 00     jmp         malloc
+@ILT+6345(??$type_case_integer@$0BA@@?$output_processor@DV?$string_output_adapter@D@__crt_stdio_output@@V?$positional_parameter_base@DV?$string_output_adapter@D@__crt_stdio_output@@@2@@__crt_stdio_output@@AEAA_N_N@Z):
+  00000001400028CE: E9 11 8F 02 00     jmp         ??$type_case_integer@$0BA@@?$output_processor@DV?$string_output_adapter@D@__crt_stdio_output@@V?$positional_parameter_base@DV?$string_output_adapter@D@__crt_stdio_output@@@2@@__crt_stdio_output@@AEAA_N_N@Z
+@ILT+6350(_RTC_Terminate):
+  00000001400028D3: E9 5C 70 00 00     jmp         _RTC_Terminate
+@ILT+6355(??1bad_exception@std@@UEAA@XZ):
+  00000001400028D8: E9 9B 94 01 00     jmp         ??1bad_exception@std@@UEAA@XZ
+@ILT+6360(?value@?$dual_state_global@PEAPEA_W@__crt_state_management@@QEAAAEAPEAPEA_WXZ):
+  00000001400028DD: E9 DE 16 06 00     jmp         ?value@?$dual_state_global@PEAPEA_W@__crt_state_management@@QEAAAEAPEAPEA_WXZ
+@ILT+6365(_itoa_s):
+  00000001400028E2: E9 79 D3 08 00     jmp         _itoa_s
+@ILT+6370(unDNameGenerateCHPE):
+  00000001400028E7: E9 B0 52 01 00     jmp         unDNameGenerateCHPE
+@ILT+6375(?state_case_normal_tchar@?$output_processor@_WV?$stream_output_adapter@_W@__crt_stdio_output@@V?$standard_base@_WV?$stream_output_adapter@_W@__crt_stdio_output@@@2@@__crt_stdio_output@@AEAA_N_W@Z):
+  00000001400028EC: E9 3F 6C 03 00     jmp         ?state_case_normal_tchar@?$output_processor@_WV?$stream_output_adapter@_W@__crt_stdio_output@@V?$standard_base@_WV?$stream_output_adapter@_W@__crt_stdio_output@@@2@@__crt_stdio_output@@AEAA_N_W@Z
+@ILT+6380(ReadNoFence64):
+  00000001400028F1: E9 8E 70 00 00     jmp         ReadNoFence64
+@ILT+6385(?validate_and_update_state_at_beginning_of_format_character@?$positional_parameter_base@DV?$stream_output_adapter@D@__crt_stdio_output@@@__crt_stdio_output@@IEAA_NXZ):
+  00000001400028F6: E9 99 4B 04 00     jmp         ?validate_and_update_state_at_beginning_of_format_character@?$positional_parameter_base@DV?$stream_output_adapter@D@__crt_stdio_output@@@__crt_stdio_output@@IEAA_NXZ
+@ILT+6390(?unsafe_value@?$cached@K@__crt_cached_ptd_host@@QEAAKXZ):
+  00000001400028FB: E9 A4 BE 01 00     jmp         ?unsafe_value@?$cached@K@__crt_cached_ptd_host@@QEAAKXZ
+@ILT+6395(??$__acrt_mbs_to_wcs_cp@U__crt_win32_buffer_internal_dynamic_resizing@@@@YAHQEBDAEAV?$__crt_win32_buffer@_WU__crt_win32_buffer_internal_dynamic_resizing@@@@I@Z):
+  0000000140002900: E9 77 98 07 00     jmp         ??$__acrt_mbs_to_wcs_cp@U__crt_win32_buffer_internal_dynamic_resizing@@@@YAHQEBDAEAV?$__crt_win32_buffer@_WU__crt_win32_buffer_internal_dynamic_resizing@@@@I@Z
+@ILT+6400(??B?$__crt_unique_heap_ptr@PEA_WU__crt_internal_free_policy@@@@QEBA_NXZ):
+  0000000140002905: E9 EE 14 06 00     jmp         ??B?$__crt_unique_heap_ptr@PEA_WU__crt_internal_free_policy@@@@QEBA_NXZ
+@ILT+6405(strcpy_s):
+  000000014000290A: E9 61 5B 06 00     jmp         strcpy_s
+@ILT+6410(?end@TryBlockMap4@FH4@@QEAA?AViterator@12@XZ):
+  000000014000290F: E9 C4 63 01 00     jmp         ?end@TryBlockMap4@FH4@@QEAA?AViterator@12@XZ
+@ILT+6415(_wtoi64):
+  0000000140002914: E9 E3 7F 06 00     jmp         _wtoi64
+@ILT+6420(_atoi64_l):
+  0000000140002919: E9 5A 7B 06 00     jmp         _atoi64_l
+@ILT+6425(?type_case_Z@?$output_processor@DV?$string_output_adapter@D@__crt_stdio_output@@V?$positional_parameter_base@DV?$string_output_adapter@D@__crt_stdio_output@@@2@@__crt_stdio_output@@AEAA_NXZ):
+  000000014000291E: E9 61 E0 03 00     jmp         ?type_case_Z@?$output_processor@DV?$string_output_adapter@D@__crt_stdio_output@@V?$positional_parameter_base@DV?$string_output_adapter@D@__crt_stdio_output@@@2@@__crt_stdio_output@@AEAA_NXZ
+@ILT+6430(wcstoul):
+  0000000140002923: E9 F0 7B 07 00     jmp         wcstoul
+@ILT+6435(__scrt_dllmain_crt_thread_attach):
+  0000000140002928: E9 93 68 00 00     jmp         __scrt_dllmain_crt_thread_attach
+@ILT+6440(_set_wpgmptr):
+  000000014000292D: E9 86 0A 06 00     jmp         _set_wpgmptr
+@ILT+6445(??0FuncInfoHeader@FH4@@QEAA@XZ):
+  0000000140002932: E9 1D 57 01 00     jmp         ??0FuncInfoHeader@FH4@@QEAA@XZ
+@ILT+6450(??$__acrt_fenv_unshift_bits@W4__acrt_fenv_abstract_control@@@@YA?AW4__acrt_fenv_abstract_control@@W40@0I@Z):
+  0000000140002937: E9 54 9E 08 00     jmp         ??$__acrt_fenv_unshift_bits@W4__acrt_fenv_abstract_control@@@@YA?AW4__acrt_fenv_abstract_control@@W40@0I@Z
+@ILT+6455(__CxxFrameHandler):
+  000000014000293C: E9 37 67 01 00     jmp         __CxxFrameHandler
+@ILT+6460(??$peek_va_arg@E@__crt_stdio_output@@YAEPEAD@Z):
+  0000000140002941: E9 12 43 02 00     jmp         ??$peek_va_arg@E@__crt_stdio_output@@YAEPEAD@Z
+@ILT+6465(?increment_buffer@UnDecorator@@AEAA_N_K@Z):
+  0000000140002946: E9 71 4B 01 00     jmp         ?increment_buffer@UnDecorator@@AEAA_N_K@Z
+@ILT+6470(?getVfTableType@UnDecorator@@AEAA?AVDName@@AEBV2@@Z):
+  000000014000294B: E9 C0 44 01 00     jmp         ?getVfTableType@UnDecorator@@AEAA?AVDName@@AEBV2@@Z
+@ILT+6475(?parse_int_from_format_string@?$output_processor@DV?$string_output_adapter@D@__crt_stdio_output@@V?$positional_parameter_base@DV?$string_output_adapter@D@__crt_stdio_output@@@2@@__crt_stdio_output@@AEAA_NQEAH@Z):
+  0000000140002950: E9 53 0F 03 00     jmp         ?parse_int_from_format_string@?$output_processor@DV?$string_output_adapter@D@__crt_stdio_output@@V?$positional_parameter_base@DV?$string_output_adapter@D@__crt_stdio_output@@@2@@__crt_stdio_output@@AEAA_NQEAH@Z
+@ILT+6480(putc):
+  0000000140002955: E9 BA C4 01 00     jmp         putc
+@ILT+6485(_towlower_internal):
+  000000014000295A: E9 51 D6 08 00     jmp         _towlower_internal
+@ILT+6490(?increment_buffer_no_check@UnDecorator@@AEAAXXZ):
+  000000014000295F: E9 90 4B 01 00     jmp         ?increment_buffer_no_check@UnDecorator@@AEAAXXZ
+@ILT+6495(?__c32rtomb_utf8@__crt_mbstring@@YA_KPEAD_UPEAU_Mbstatet@@AEAV__crt_cached_ptd_host@@@Z):
+  0000000140002964: E9 CF 95 08 00     jmp         ?__c32rtomb_utf8@__crt_mbstring@@YA_KPEAD_UPEAU_Mbstatet@@AEAV__crt_cached_ptd_host@@@Z
+@ILT+6500(?isNoExcept@__FrameHandler3@@SA_NPEBU_s_FuncInfo@@@Z):
+  0000000140002969: E9 7A AD 01 00     jmp         ?isNoExcept@__FrameHandler3@@SA_NPEBU_s_FuncInfo@@@Z
+@ILT+6505(?getDecoratedName@UnDecorator@@AEAA?AVDName@@XZ):
+  000000014000296E: E9 AD DD 00 00     jmp         ?getDecoratedName@UnDecorator@@AEAA?AVDName@@XZ
+@ILT+6510(??$?R_W@__crt_internal_free_policy@@QEBAXQEB_W@Z):
+  0000000140002973: E9 4C 0A 06 00     jmp         ??$?R_W@__crt_internal_free_policy@@QEBAXQEB_W@Z
+@ILT+6515(??$get_parameter_type@X@?$positional_parameter_base@_WV?$string_output_adapter@_W@__crt_stdio_output@@@__crt_stdio_output@@CA?AW4parameter_type@01@PEAX@Z):
+  0000000140002978: E9 E3 33 02 00     jmp         ??$get_parameter_type@X@?$positional_parameter_base@_WV?$string_output_adapter@_W@__crt_stdio_output@@@__crt_stdio_output@@CA?AW4parameter_type@01@PEAX@Z
+@ILT+6520(?state_case_normal@?$output_processor@_WV?$stream_output_adapter@_W@__crt_stdio_output@@V?$positional_parameter_base@_WV?$stream_output_adapter@_W@__crt_stdio_output@@@2@@__crt_stdio_output@@AEAA_NXZ):
+  000000014000297D: E9 5E 57 03 00     jmp         ?state_case_normal@?$output_processor@_WV?$stream_output_adapter@_W@__crt_stdio_output@@V?$positional_parameter_base@_WV?$stream_output_adapter@_W@__crt_stdio_output@@@2@@__crt_stdio_output@@AEAA_NXZ
+@ILT+6525(??$fill_buffer@D@?$input_processor@DV?$stream_input_adapter@D@__crt_stdio_input@@@__crt_stdio_input@@CAXQEFAD_K1@Z):
+  0000000140002982: E9 29 A3 04 00     jmp         ??$fill_buffer@D@?$input_processor@DV?$stream_input_adapter@D@__crt_stdio_input@@@__crt_stdio_input@@CAXQEFAD_K1@Z
+@ILT+6530(?getCHPEName@UnDecorator@@QEAAPEADPEADH@Z):
+  0000000140002987: E9 28 CB 00 00     jmp         ?getCHPEName@UnDecorator@@QEAAPEADPEADH@Z
+@ILT+6535(log10):
+  000000014000298C: E9 EF EA 08 00     jmp         log10
+@ILT+6540(??$type_case_integer@$07@?$output_processor@_WV?$stream_output_adapter@_W@__crt_stdio_output@@V?$standard_base@_WV?$stream_output_adapter@_W@__crt_stdio_output@@@2@@__crt_stdio_output@@AEAA_N_N@Z):
+  0000000140002991: E9 2E 5A 02 00     jmp         ??$type_case_integer@$07@?$output_processor@_WV?$stream_output_adapter@_W@__crt_stdio_output@@V?$standard_base@_WV?$stream_output_adapter@_W@__crt_stdio_output@@@2@@__crt_stdio_output@@AEAA_N_N@Z
+@ILT+6545(_wcstoi64_l):
+  0000000140002996: E9 45 6B 07 00     jmp         _wcstoi64_l
+@ILT+6550(?state_case_size@?$output_processor@DV?$stream_output_adapter@D@__crt_stdio_output@@V?$positional_parameter_base@DV?$stream_output_adapter@D@__crt_stdio_output@@@2@@__crt_stdio_output@@AEAA_NXZ):
+  000000014000299B: E9 20 72 03 00     jmp         ?state_case_size@?$output_processor@DV?$stream_output_adapter@D@__crt_stdio_output@@V?$positional_parameter_base@DV?$stream_output_adapter@D@__crt_stdio_output@@@2@@__crt_stdio_output@@AEAA_NXZ
+@ILT+6555(_set_pgmptr):
+  00000001400029A0: E9 07 0A 06 00     jmp         _set_pgmptr
+@ILT+6560(_unlock_locales):
+  00000001400029A5: E9 A2 C1 06 00     jmp         _unlock_locales
+@ILT+6565(__TypeMatch):
+  00000001400029AA: E9 FD AD 01 00     jmp         __TypeMatch
+@ILT+6570(??$__crt_interlocked_exchange_pointer@XPEAX@@YAPEAXPEDSEAXQEAX@Z):
+  00000001400029AF: E9 24 95 06 00     jmp         ??$__crt_interlocked_exchange_pointer@XPEAX@@YAPEAXPEDSEAXQEAX@Z
+@ILT+6575(_close_nolock_internal):
+  00000001400029B4: E9 B7 E1 08 00     jmp         _close_nolock_internal
+@ILT+6580(?get@?$__crt_unique_heap_ptr@U__crt_locale_pointers@@U__crt_internal_free_policy@@@@QEBAPEAU__crt_locale_pointers@@XZ):
+  00000001400029B9: E9 0E 2D 06 00     jmp         ?get@?$__crt_unique_heap_ptr@U__crt_locale_pointers@@U__crt_internal_free_policy@@@@QEBAPEAU__crt_locale_pointers@@XZ
+@ILT+6585(__castguard_check_failure_user_handled):
+  00000001400029BE: E9 79 70 00 00     jmp         __castguard_check_failure_user_handled
+@ILT+6590(__acrt_getptd_noexit_explicit):
+  00000001400029C3: E9 FC E3 06 00     jmp         __acrt_getptd_noexit_explicit
+@ILT+6595(?state_case_normal_common@?$output_processor@_WV?$stream_output_adapter@_W@__crt_stdio_output@@V?$positional_parameter_base@_WV?$stream_output_adapter@_W@__crt_stdio_output@@@2@@__crt_stdio_output@@AEAA_NXZ):
+  00000001400029C8: E9 AF 62 03 00     jmp         ?state_case_normal_common@?$output_processor@_WV?$stream_output_adapter@_W@__crt_stdio_output@@V?$positional_parameter_base@_WV?$stream_output_adapter@_W@__crt_stdio_output@@@2@@__crt_stdio_output@@AEAA_NXZ
+@ILT+6600(__acrt_stdio_flush_and_write_wide_nolock):
+  00000001400029CD: E9 7E EB 06 00     jmp         __acrt_stdio_flush_and_write_wide_nolock
+@ILT+6605(??$is_pointer_specifier@D@?$positional_parameter_base@DV?$string_output_adapter@D@__crt_stdio_output@@@__crt_stdio_output@@CA_ND@Z):
+  00000001400029D2: E9 C1 34 02 00     jmp         ??$is_pointer_specifier@D@?$positional_parameter_base@DV?$string_output_adapter@D@__crt_stdio_output@@@__crt_stdio_output@@CA_ND@Z
+@ILT+6610(__acrt_initialize_fmode):
+  00000001400029D7: E9 6C EF 07 00     jmp         __acrt_initialize_fmode
+@ILT+6615(_control87):
+  00000001400029DC: E9 6F 05 09 00     jmp         _control87
+@ILT+6620(?set_flag@?$output_processor@DV?$string_output_adapter@D@__crt_stdio_output@@V?$format_validation_base@DV?$string_output_adapter@D@__crt_stdio_output@@@2@@__crt_stdio_output@@AEAAXI@Z):
+  00000001400029E1: E9 16 46 03 00     jmp         ?set_flag@?$output_processor@DV?$string_output_adapter@D@__crt_stdio_output@@V?$format_validation_base@DV?$string_output_adapter@D@__crt_stdio_output@@@2@@__crt_stdio_output@@AEAAXI@Z
+@ILT+6625(??$get_parameter_type@X@?$positional_parameter_base@DV?$stream_output_adapter@D@__crt_stdio_output@@@__crt_stdio_output@@CA?AW4parameter_type@01@PEAX@Z):
+  00000001400029E6: E9 5D 33 02 00     jmp         ??$get_parameter_type@X@?$positional_parameter_base@DV?$stream_output_adapter@D@__crt_stdio_output@@@__crt_stdio_output@@CA?AW4parameter_type@01@PEAX@Z
+@ILT+6630(_write):
+  00000001400029EB: E9 78 D0 06 00     jmp         _write
+@ILT+6635(_atoi_l):
+  00000001400029F0: E9 6F 7B 06 00     jmp         _atoi_l
+@ILT+6640(??$extract_argument_from_va_list@F_J@?$positional_parameter_base@DV?$stream_output_adapter@D@__crt_stdio_output@@@__crt_stdio_output@@IEAA_NAEA_J@Z):
+  00000001400029F5: E9 B6 F1 01 00     jmp         ??$extract_argument_from_va_list@F_J@?$positional_parameter_base@DV?$stream_output_adapter@D@__crt_stdio_output@@@__crt_stdio_output@@IEAA_NAEA_J@Z
+@ILT+6645(?state_case_normal@?$output_processor@DV?$stream_output_adapter@D@__crt_stdio_output@@V?$format_validation_base@DV?$stream_output_adapter@D@__crt_stdio_output@@@2@@__crt_stdio_output@@AEAA_NXZ):
+  00000001400029FA: E9 29 4C 03 00     jmp         ?state_case_normal@?$output_processor@DV?$stream_output_adapter@D@__crt_stdio_output@@V?$format_validation_base@DV?$stream_output_adapter@D@__crt_stdio_output@@@2@@__crt_stdio_output@@AEAA_NXZ
+@ILT+6650(__acrt_GetXStateFeaturesMask):
+  00000001400029FF: E9 F4 AE 06 00     jmp         __acrt_GetXStateFeaturesMask
+@ILT+6655(?state_case_type@?$output_processor@_WV?$stream_output_adapter@_W@__crt_stdio_output@@V?$format_validation_base@_WV?$stream_output_adapter@_W@__crt_stdio_output@@@2@@__crt_stdio_output@@AEAA_NXZ):
+  0000000140002A04: E9 6F AC 03 00     jmp         ?state_case_type@?$output_processor@_WV?$stream_output_adapter@_W@__crt_stdio_output@@V?$format_validation_base@_WV?$stream_output_adapter@_W@__crt_stdio_output@@@2@@__crt_stdio_output@@AEAA_NXZ
+@ILT+6660(?is_valid@?$__crt_unique_heap_ptr@DU__crt_internal_free_policy@@@@QEBA_NXZ):
+  0000000140002A09: E9 EE 79 00 00     jmp         ?is_valid@?$__crt_unique_heap_ptr@DU__crt_internal_free_policy@@@@QEBA_NXZ
+@ILT+6665(at_quick_exit):
+  0000000140002A0E: E9 31 6B 00 00     jmp         at_quick_exit
+@ILT+6670(?type_case_x@?$output_processor@DV?$stream_output_adapter@D@__crt_stdio_output@@V?$format_validation_base@DV?$stream_output_adapter@D@__crt_stdio_output@@@2@@__crt_stdio_output@@AEAA_NXZ):
+  0000000140002A13: E9 F8 35 04 00     jmp         ?type_case_x@?$output_processor@DV?$stream_output_adapter@D@__crt_stdio_output@@V?$format_validation_base@DV?$stream_output_adapter@D@__crt_stdio_output@@@2@@__crt_stdio_output@@AEAA_NXZ
+@ILT+6675(?state_case_size@?$output_processor@DV?$stream_output_adapter@D@__crt_stdio_output@@V?$format_validation_base@DV?$stream_output_adapter@D@__crt_stdio_output@@@2@@__crt_stdio_output@@AEAA_NXZ):
+  0000000140002A18: E9 BB 6F 03 00     jmp         ?state_case_size@?$output_processor@DV?$stream_output_adapter@D@__crt_stdio_output@@V?$format_validation_base@DV?$stream_output_adapter@D@__crt_stdio_output@@@2@@__crt_stdio_output@@AEAA_NXZ
+@ILT+6680(??$type_case_integer_parse_into_buffer@_K$0BA@@?$output_processor@DV?$stream_output_adapter@D@__crt_stdio_output@@V?$format_validation_base@DV?$stream_output_adapter@D@__crt_stdio_output@@@2@@__crt_stdio_output@@AEAAX_K_N@Z):
+  0000000140002A1D: E9 12 CF 02 00     jmp         ??$type_case_integer_parse_into_buffer@_K$0BA@@?$output_processor@DV?$stream_output_adapter@D@__crt_stdio_output@@V?$format_validation_base@DV?$stream_output_adapter@D@__crt_stdio_output@@@2@@__crt_stdio_output@@AEAAX_K_N@Z
+@ILT+6685(??$type_case_integer@$09@?$output_processor@_WV?$stream_output_adapter@_W@__crt_stdio_output@@V?$standard_base@_WV?$stream_output_adapter@_W@__crt_stdio_output@@@2@@__crt_stdio_output@@AEAA_N_N@Z):
+  0000000140002A22: E9 FD 78 02 00     jmp         ??$type_case_integer@$09@?$output_processor@_WV?$stream_output_adapter@_W@__crt_stdio_output@@V?$standard_base@_WV?$stream_output_adapter@_W@__crt_stdio_output@@@2@@__crt_stdio_output@@AEAA_N_N@Z
+@ILT+6690(?ReadPointerNoFence@@YAPEAXPEDSEAX@Z):
+  0000000140002A27: E9 50 95 06 00     jmp         ?ReadPointerNoFence@@YAPEAXPEDSEAX@Z
+@ILT+6695(?detach@?$__crt_unique_heap_ptr@P6AXXZU__crt_internal_free_policy@@@@QEAAPEAP6AXXZXZ):
+  0000000140002A2C: E9 63 54 06 00     jmp         ?detach@?$__crt_unique_heap_ptr@P6AXXZU__crt_internal_free_policy@@@@QEAAPEAP6AXXZXZ
+@ILT+6700(__p___wargv):
+  0000000140002A31: E9 36 21 06 00     jmp         __p___wargv
+@ILT+6705(??R<lambda_6c6d19daa7c7d45df7f17119b7c25976>@@QEBA@XZ):
+  0000000140002A36: E9 B1 59 05 00     jmp         ??R<lambda_6c6d19daa7c7d45df7f17119b7c25976>@@QEBA@XZ
+@ILT+6710(?value@?$dual_state_global@PEAU__crt_locale_data@@@__crt_state_management@@QEAAAEAPEAU__crt_locale_data@@XZ):
+  0000000140002A3B: E9 24 2D 06 00     jmp         ?value@?$dual_state_global@PEAU__crt_locale_data@@@__crt_state_management@@QEAAAEAPEAU__crt_locale_data@@XZ
+@ILT+6715(?type_case_X@?$output_processor@_WV?$stream_output_adapter@_W@__crt_stdio_output@@V?$format_validation_base@_WV?$stream_output_adapter@_W@__crt_stdio_output@@@2@@__crt_stdio_output@@AEAA_NXZ):
+  0000000140002A40: E9 6B DC 03 00     jmp         ?type_case_X@?$output_processor@_WV?$stream_output_adapter@_W@__crt_stdio_output@@V?$format_validation_base@_WV?$stream_output_adapter@_W@__crt_stdio_output@@@2@@__crt_stdio_output@@AEAA_NXZ
+@ILT+6720(__acrt_locale_initialize_ctype):
+  0000000140002A45: E9 FE F0 07 00     jmp         __acrt_locale_initialize_ctype
+@ILT+6725(?DecompFuncInfo@FH4@@YA_JPEAEAEAUFuncInfo4@1@_KH_N@Z):
+  0000000140002A4A: E9 9D 57 01 00     jmp         ?DecompFuncInfo@FH4@@YA_JPEAEAEAUFuncInfo4@1@_KH_N@Z
+@ILT+6730(??0?$input_adapter_character_source@V?$string_input_adapter@_W@__crt_stdio_input@@@__crt_strtox@@QEAA@QEAV?$string_input_adapter@_W@__crt_stdio_input@@_KQEA_N@Z):
+  0000000140002A4F: E9 40 50 05 00     jmp         ??0?$input_adapter_character_source@V?$string_input_adapter@_W@__crt_stdio_input@@@__crt_strtox@@QEAA@QEAV?$string_input_adapter@_W@__crt_stdio_input@@_KQEA_N@Z
+@ILT+6735(_wcstoimax_l):
+  0000000140002A54: E9 77 6B 07 00     jmp         _wcstoimax_l
+@ILT+6740(?__crt_fast_encode_pointer@@YA?AU__crt_fast_encoded_nullptr_t@@$$T@Z):
+  0000000140002A59: E9 16 1A 06 00     jmp         ?__crt_fast_encode_pointer@@YA?AU__crt_fast_encoded_nullptr_t@@$$T@Z
+@ILT+6745(?type_case_u@?$output_processor@DV?$stream_output_adapter@D@__crt_stdio_output@@V?$format_validation_base@DV?$stream_output_adapter@D@__crt_stdio_output@@@2@@__crt_stdio_output@@AEAA_NXZ):
+  0000000140002A5E: E9 4D 35 04 00     jmp         ?type_case_u@?$output_processor@DV?$stream_output_adapter@D@__crt_stdio_output@@V?$format_validation_base@DV?$stream_output_adapter@D@__crt_stdio_output@@@2@@__crt_stdio_output@@AEAA_NXZ
+@ILT+6750(_strtoui64):
+  0000000140002A63: E9 FC 64 07 00     jmp         _strtoui64
+@ILT+6755(?type_case_d@?$output_processor@_WV?$stream_output_adapter@_W@__crt_stdio_output@@V?$standard_base@_WV?$stream_output_adapter@_W@__crt_stdio_output@@@2@@__crt_stdio_output@@AEAA_NXZ):
+  0000000140002A68: E9 03 17 04 00     jmp         ?type_case_d@?$output_processor@_WV?$stream_output_adapter@_W@__crt_stdio_output@@V?$standard_base@_WV?$stream_output_adapter@_W@__crt_stdio_output@@@2@@__crt_stdio_output@@AEAA_NXZ
+@ILT+6760(?advance_to_next_pass@?$standard_base@DV?$stream_output_adapter@D@__crt_stdio_output@@@__crt_stdio_output@@IEAA_NXZ):
+  0000000140002A6D: E9 1E F7 02 00     jmp         ?advance_to_next_pass@?$standard_base@DV?$stream_output_adapter@D@__crt_stdio_output@@@__crt_stdio_output@@IEAA_NXZ
+@ILT+6765(signal):
+  0000000140002A72: E9 05 3F 08 00     jmp         signal
+@ILT+6770(?getArgumentTypes@UnDecorator@@AEAA?AVDName@@XZ):
+  0000000140002A77: E9 F8 B8 00 00     jmp         ?getArgumentTypes@UnDecorator@@AEAA?AVDName@@XZ
+@ILT+6775(?value@?$dual_state_global@P6AXPEB_W00I_K@Z@__crt_state_management@@QEAAAEAP6AXPEB_W00I_K@ZAEAV__crt_cached_ptd_host@@@Z):
+  0000000140002A7C: E9 E3 89 06 00     jmp         ?value@?$dual_state_global@P6AXPEB_W00I_K@Z@__crt_state_management@@QEAAAEAP6AXPEB_W00I_K@ZAEAV__crt_cached_ptd_host@@@Z
+@ILT+6780(?suppress_assignment@?$format_string_parser@D@__crt_stdio_input@@QEBA_NXZ):
+  0000000140002A81: E9 52 E3 05 00     jmp         ?suppress_assignment@?$format_string_parser@D@__crt_stdio_input@@QEBA_NXZ
+@ILT+6785(?state_case_dot@?$output_processor@_WV?$stream_output_adapter@_W@__crt_stdio_output@@V?$standard_base@_WV?$stream_output_adapter@_W@__crt_stdio_output@@@2@@__crt_stdio_output@@AEAA_NXZ):
+  0000000140002A86: E9 D5 47 03 00     jmp         ?state_case_dot@?$output_processor@_WV?$stream_output_adapter@_W@__crt_stdio_output@@V?$standard_base@_WV?$stream_output_adapter@_W@__crt_stdio_output@@@2@@__crt_stdio_output@@AEAA_NXZ
+@ILT+6790(??1?$output_processor@DV?$stream_output_adapter@D@__crt_stdio_output@@V?$positional_parameter_base@DV?$stream_output_adapter@D@__crt_stdio_output@@@2@@__crt_stdio_output@@QEAA@XZ):
+  0000000140002A8B: E9 84 E7 02 00     jmp         ??1?$output_processor@DV?$stream_output_adapter@D@__crt_stdio_output@@V?$positional_parameter_base@DV?$stream_output_adapter@D@__crt_stdio_output@@@2@@__crt_stdio_output@@QEAA@XZ
+@ILT+6795(??$?0AEBV?$string_output_adapter@_W@__crt_stdio_output@@AEB_KAEBQEB_WAEAV__crt_cached_ptd_host@@AEBQEAD@?$standard_base@_WV?$string_output_adapter@_W@__crt_stdio_output@@@__crt_stdio_output@@IEAA@AEBV?$string_output_adapter@_W@1@AEB_KAEBQEB_WAEAV__crt_cached_ptd_host@@AEBQEAD@Z):
+  0000000140002A90: E9 4B CA 01 00     jmp         ??$?0AEBV?$string_output_adapter@_W@__crt_stdio_output@@AEB_KAEBQEB_WAEAV__crt_cached_ptd_host@@AEBQEAD@?$standard_base@_WV?$string_output_adapter@_W@__crt_stdio_output@@@__crt_stdio_output@@IEAA@AEBV?$string_output_adapter@_W@1@AEB_KAEBQEB_WAEAV__crt_cached_ptd_host@@AEBQEAD@Z
+@ILT+6800(?state_case_width@?$output_processor@DV?$stream_output_adapter@D@__crt_stdio_output@@V?$format_validation_base@DV?$stream_output_adapter@D@__crt_stdio_output@@@2@@__crt_stdio_output@@AEAA_NXZ):
+  0000000140002A95: E9 36 D7 03 00     jmp         ?state_case_width@?$output_processor@DV?$stream_output_adapter@D@__crt_stdio_output@@V?$format_validation_base@DV?$stream_output_adapter@D@__crt_stdio_output@@@2@@__crt_stdio_output@@AEAA_NXZ
+@ILT+6805(?type_case_s_compute_narrow_string_length@?$output_processor@_WV?$string_output_adapter@_W@__crt_stdio_output@@V?$positional_parameter_base@_WV?$string_output_adapter@_W@__crt_stdio_output@@@2@@__crt_stdio_output@@AEAAHH_W@Z):
+  0000000140002A9A: E9 31 33 04 00     jmp         ?type_case_s_compute_narrow_string_length@?$output_processor@_WV?$string_output_adapter@_W@__crt_stdio_output@@V?$positional_parameter_base@_WV?$string_output_adapter@_W@__crt_stdio_output@@@2@@__crt_stdio_output@@AEAAHH_W@Z
+@ILT+6810(??$type_case_integer_parse_into_buffer@_K$09@?$output_processor@DV?$string_output_adapter@D@__crt_stdio_output@@V?$positional_parameter_base@DV?$string_output_adapter@D@__crt_stdio_output@@@2@@__crt_stdio_output@@AEAAX_K_N@Z):
+  0000000140002A9F: E9 20 C7 02 00     jmp         ??$type_case_integer_parse_into_buffer@_K$09@?$output_processor@DV?$string_output_adapter@D@__crt_stdio_output@@V?$positional_parameter_base@DV?$string_output_adapter@D@__crt_stdio_output@@@2@@__crt_stdio_output@@AEAAX_K_N@Z
+@ILT+6815(??0?$string_input_adapter@_W@__crt_stdio_input@@QEAA@QEB_W_K@Z):
+  0000000140002AA4: E9 33 52 05 00     jmp         ??0?$string_input_adapter@_W@__crt_stdio_input@@QEAA@QEB_W_K@Z
+@ILT+6820(?state_transition_table@?$format_validation_base@_WV?$string_output_adapter@_W@__crt_stdio_output@@@__crt_stdio_output@@KAAEBV?$spectre_mitigated_lookup_table@Ustate_transition_pair@__crt_stdio_output@@$0IA@@2@XZ):
+  0000000140002AA9: E9 1E DB 03 00     jmp         ?state_transition_table@?$format_validation_base@_WV?$string_output_adapter@_W@__crt_stdio_output@@@__crt_stdio_output@@KAAEBV?$spectre_mitigated_lookup_table@Ustate_transition_pair@__crt_stdio_output@@$0IA@@2@XZ
+@ILT+6825(__lc_lctowcs):
+  0000000140002AAE: E9 C9 2D 06 00     jmp         __lc_lctowcs
+@ILT+6830(__threadid):
+  0000000140002AB3: E9 0C E4 06 00     jmp         __threadid
+@ILT+6835(??$?RU__crt_locale_data@@@__crt_internal_free_policy@@QEBAXQEBU__crt_locale_data@@@Z):
+  0000000140002AB8: E9 77 21 06 00     jmp         ??$?RU__crt_locale_data@@@__crt_internal_free_policy@@QEBAXQEBU__crt_locale_data@@@Z
+@ILT+6840(_iswctype_l):
+  0000000140002ABD: E9 7A 37 07 00     jmp         _iswctype_l
+@ILT+6845(?type_case_s_compute_narrow_string_length@?$output_processor@_WV?$stream_output_adapter@_W@__crt_stdio_output@@V?$standard_base@_WV?$stream_output_adapter@_W@__crt_stdio_output@@@2@@__crt_stdio_output@@AEAAHH_W@Z):
+  0000000140002AC2: E9 29 31 04 00     jmp         ?type_case_s_compute_narrow_string_length@?$output_processor@_WV?$stream_output_adapter@_W@__crt_stdio_output@@V?$standard_base@_WV?$stream_output_adapter@_W@__crt_stdio_output@@@2@@__crt_stdio_output@@AEAAHH_W@Z
+@ILT+6850(_fgetc_nolock):
+  0000000140002AC7: E9 F0 83 07 00     jmp         _fgetc_nolock
+@ILT+6855(wctomb):
+  0000000140002ACC: E9 07 18 07 00     jmp         wctomb
+@ILT+6860(?type_case_c_tchar@?$output_processor@DV?$stream_output_adapter@D@__crt_stdio_output@@V?$format_validation_base@DV?$stream_output_adapter@D@__crt_stdio_output@@@2@@__crt_stdio_output@@AEAA_ND@Z):
+  0000000140002AD1: E9 F2 08 04 00     jmp         ?type_case_c_tchar@?$output_processor@DV?$stream_output_adapter@D@__crt_stdio_output@@V?$format_validation_base@DV?$stream_output_adapter@D@__crt_stdio_output@@@2@@__crt_stdio_output@@AEAA_ND@Z
+@ILT+6865(?process_string_specifier@?$input_processor@_WV?$stream_input_adapter@_W@__crt_stdio_input@@@__crt_stdio_input@@AEAA_NW4conversion_mode@2@@Z):
+  0000000140002AD6: E9 51 C9 05 00     jmp         ?process_string_specifier@?$input_processor@_WV?$stream_input_adapter@_W@__crt_stdio_input@@@__crt_stdio_input@@AEAA_NW4conversion_mode@2@@Z
+@ILT+6870(??$get_parameter_type@Uansi_string@?1??type_case_Z@?$output_processor@_WV?$string_output_adapter@_W@__crt_stdio_output@@V?$positional_parameter_base@_WV?$string_output_adapter@_W@__crt_stdio_output@@@2@@__crt_stdio_output@@AEAA_NXZ@@?$positional_parameter_base@_WV?$string_output_adapter@_W@__crt_stdio_output@@@__crt_stdio_output@@CA?AW4parameter_type@01@PEAUansi_string@?1??type_case_Z@?$output_processor@_WV?$string_output_adapter@_W@__crt_stdio_output@@V?$positional_parameter_base@_WV?$string_output_adapter@_W@__crt_stdio_output@@@2@@1@AEAA_NXZ@@Z):
+  0000000140002ADB: E9 60 32 02 00     jmp         ??$get_parameter_type@Uansi_string@?1??type_case_Z@?$output_processor@_WV?$string_output_adapter@_W@__crt_stdio_output@@V?$positional_parameter_base@_WV?$string_output_adapter@_W@__crt_stdio_output@@@2@@__crt_stdio_output@@AEAA_NXZ@@?$positional_parameter_base@_WV?$string_output_adapter@_W@__crt_stdio_output@@@__crt_stdio_output@@CA?AW4parameter_type@01@PEAUansi_string@?1??type_case_Z@?$output_processor@_WV?$string_output_adapter@_W@__crt_stdio_output@@V?$positional_parameter_base@_WV?$string_output_adapter@_W@__crt_stdio_output@@@2@@1@AEAA_NXZ@@Z
+@ILT+6875(?type_case_d@?$output_processor@DV?$string_output_adapter@D@__crt_stdio_output@@V?$standard_base@DV?$string_output_adapter@D@__crt_stdio_output@@@2@@__crt_stdio_output@@AEAA_NXZ):
+  0000000140002AE0: E9 5B 16 04 00     jmp         ?type_case_d@?$output_processor@DV?$string_output_adapter@D@__crt_stdio_output@@V?$standard_base@DV?$string_output_adapter@D@__crt_stdio_output@@@2@@__crt_stdio_output@@AEAA_NXZ
+@ILT+6880(?type_case_s@?$output_processor@_WV?$string_output_adapter@_W@__crt_stdio_output@@V?$format_validation_base@_WV?$string_output_adapter@_W@__crt_stdio_output@@@2@@__crt_stdio_output@@AEAA_NXZ):
+  0000000140002AE5: E9 62 2C 04 00     jmp         ?type_case_s@?$output_processor@_WV?$string_output_adapter@_W@__crt_stdio_output@@V?$format_validation_base@_WV?$string_output_adapter@_W@__crt_stdio_output@@@2@@__crt_stdio_output@@AEAA_NXZ
+@ILT+6885(__stdio_common_vswscanf):
+  0000000140002AEA: E9 FD F0 05 00     jmp         __stdio_common_vswscanf
+@ILT+6890(??$write_floating_point@M@?$input_processor@_WV?$string_input_adapter@_W@__crt_stdio_input@@@__crt_stdio_input@@AEAA_NAEBM@Z):
+  0000000140002AEF: E9 F8 4A 05 00     jmp         ??$write_floating_point@M@?$input_processor@_WV?$string_input_adapter@_W@__crt_stdio_input@@@__crt_stdio_input@@AEAA_NAEBM@Z
+@ILT+6895(?get@?$__crt_unique_handle_t@U__crt_findfile_traits@@@@QEBAPEAXXZ):
+  0000000140002AF4: E9 6F B2 07 00     jmp         ?get@?$__crt_unique_handle_t@U__crt_findfile_traits@@@@QEBAPEAXXZ
+@ILT+6900(_ltow_s):
+  0000000140002AF9: E9 8E D2 08 00     jmp         _ltow_s

@@ -1,0 +1,114 @@
+DATESEG SEGMENT PARA PUBLIC 'CODE'
+ ASSUME CS:DATESEG
+ PUBLIC days_in_month, first_weekday
+savedw DW 0
+
+days_in_month PROC FAR
+ PUSH BX
+ PUSH CX
+ PUSH DX
+ CMP CX,2
+ JE feb
+ CMP CX,4
+ JE d30
+ CMP CX,6
+ JE d30
+ CMP CX,9
+ JE d30
+ CMP CX,11
+ JE d30
+ MOV AX,31
+ JMP dret
+d30: MOV AX,30
+ JMP dret
+feb:
+ MOV AX,BX
+ XOR DX,DX
+ MOV CX,400
+ DIV CX
+ CMP DX,0
+ JE leap
+ MOV AX,BX
+ XOR DX,DX
+ MOV CX,100
+ DIV CX
+ CMP DX,0
+ JE nleap
+ MOV AX,BX
+ XOR DX,DX
+ MOV CX,4
+ DIV CX
+ CMP DX,0
+ JE leap
+nleap: MOV AX,28
+ JMP dret
+leap: MOV AX,29
+dret:
+ POP DX
+ POP CX
+ POP BX
+ RETF
+days_in_month ENDP
+first_weekday PROC FAR
+ PUSH BX
+ PUSH CX
+ PUSH DX
+ PUSH SI
+ PUSH DI
+ MOV AX,CX
+ CMP AX,3
+ JGE fwok
+ ADD CX,12
+ DEC BX
+fwok:
+ MOV AX,BX
+ XOR DX,DX
+ MOV SI,100
+ DIV SI
+ MOV DI,AX
+ MOV SI,DX
+ MOV AX,CX
+ INC AX
+ MOV DX,13
+ MUL DX
+ XOR DX,DX
+ MOV BX,5
+ DIV BX
+ MOV BX,AX
+ MOV AX,1
+ ADD AX,BX
+ ADD AX,SI
+ MOV savedw,AX
+ MOV AX,SI
+ XOR DX,DX
+ MOV BX,4
+ DIV BX
+ ADD savedw,AX
+ MOV AX,DI
+ XOR DX,DX
+ MOV BX,4
+ DIV BX
+ ADD savedw,AX
+ MOV AX,DI
+ MOV BX,5
+ MUL BX
+ ADD savedw,AX
+ MOV AX,savedw
+ XOR DX,DX
+ MOV BX,7
+ DIV BX
+ MOV AX,DX
+ ADD AX,6
+ XOR DX,DX
+ MOV BX,7
+ DIV BX
+ MOV AX,DX
+ POP DI
+ POP SI
+ POP DX
+ POP CX
+ POP BX
+ RETF
+first_weekday ENDP
+DATESEG ENDS
+END

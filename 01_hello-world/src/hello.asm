@@ -1,0 +1,15 @@
+.MODEL SMALL
+.STACK 100H
+.DATA
+    msg DB 'Hello, World!', 0DH, 0AH, '$'
+.CODE
+MAIN PROC
+    MOV AX, @DATA
+    MOV DS, AX
+    LEA DX, msg
+    MOV AH, 09H
+    INT 21H
+    MOV AX, 4C00H
+    INT 21H
+MAIN ENDP
+END MAIN

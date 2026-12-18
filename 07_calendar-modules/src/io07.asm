@@ -1,0 +1,38 @@
+IOSEG SEGMENT PARA PUBLIC 'CODE'
+ ASSUME CS:IOSEG
+ PUBLIC print_num, print_crlf
+
+print_num PROC FAR
+ PUSH BX
+ PUSH CX
+ PUSH DX
+ XOR CX,CX
+ MOV BX,10
+pndiv: XOR DX,DX
+ DIV BX
+ PUSH DX
+ INC CX
+ CMP AX,0
+ JNE pndiv
+pnout: POP DX
+ ADD DL,'0'
+ MOV AH,02H
+ INT 21H
+ LOOP pnout
+ POP DX
+ POP CX
+ POP BX
+ RETF
+print_num ENDP
+
+print_crlf PROC FAR
+ MOV DL,0DH
+ MOV AH,02H
+ INT 21H
+ MOV DL,0AH
+ MOV AH,02H
+ INT 21H
+ RETF
+print_crlf ENDP
+IOSEG ENDS
+END

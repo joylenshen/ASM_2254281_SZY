@@ -1,0 +1,246 @@
+; fib.asm - recursive fibonacci, memo, 128-bit (DOS 16-bit)
+.MODEL SMALL
+STACK_SEG SEGMENT PARA STACK 'STACK'
+ DW 4096 DUP(0)
+STACK_TOP LABEL WORD
+STACK_SEG ENDS
+.DATA
+ prompt DB 'Input n (1-100): $'
+ errmsg DB 0DH,0AH,'Invalid input! n must be 1..100.',0DH,0AH,'$'
+ outmsg DB 0DH,0AH,'F(n) = $'
+ crlf DB 0DH,0AH,'$'
+ nval DW 0
+ computed DB 101 DUP(0)
+ fibtab DW 808 DUP(0)
+ tmp128 DW 8 DUP(0)
+ tenval DW 10
+.CODE
+main PROC
+ MOV AX,@DATA
+ MOV DS,AX
+ MOV ES,AX
+ MOV AX,STACK_SEG
+ MOV SS,AX
+ MOV SP,OFFSET STACK_TOP
+ LEA DX,prompt
+ MOV AH,09H
+ INT 21H
+ XOR BX,BX
+ XOR DI,DI
+readl:
+ MOV AH,01H
+ INT 21H
+ CMP AL,0DH
+ JE read_done
+ CMP AL,'0'
+ JB bad
+ CMP AL,'9'
+ JA bad
+ SUB AL,'0'
+ XOR AH,AH
+ PUSH AX
+ MOV AX,BX
+ MOV DX,10
+ MUL DX
+ POP CX
+ ADD AX,CX
+ MOV BX,AX
+ CMP BX,100
+ JA bad
+ INC DI
+ JMP readl
+read_done:
+ CMP DI,0
+ JE bad
+ CMP BX,1
+ JB bad
+ CMP BX,100
+ JA bad
+ MOV nval,BX
+ MOV AX,BX
+ PUSH AX
+ CALL fibproc
+ POP AX
+ LEA DX,outmsg
+ MOV AH,09H
+ INT 21H
+ MOV AX,nval
+ MOV DX,16
+ MUL DX
+ LEA SI,fibtab
+ ADD SI,AX
+ CALL print128
+ LEA DX,crlf
+ MOV AH,09H
+ INT 21H
+ MOV AX,4C00H
+ INT 21H
+bad:
+ LEA DX,errmsg
+ MOV AH,09H
+ INT 21H
+ MOV AX,4C00H
+ INT 21H
+main ENDP
+fibproc PROC NEAR
+ PUSH BP
+ MOV BP,SP
+ PUSH BX
+ PUSH CX
+ PUSH DX
+ PUSH SI
+ PUSH DI
+ MOV BX,[BP+4]
+ CMP BYTE PTR computed[BX],1
+ JE fdone
+ CMP BX,0
+ JE fzero
+ CMP BX,1
+ JE fone
+ MOV AX,BX
+ DEC AX
+ PUSH AX
+ CALL fibproc
+ POP AX
+ MOV AX,BX
+ SUB AX,2
+ PUSH AX
+ CALL fibproc
+ POP AX
+ MOV AX,[BP+4]
+ DEC AX
+ MOV DX,16
+ MUL DX
+ LEA SI,fibtab
+ ADD SI,AX
+ MOV AX,[BP+4]
+ SUB AX,2
+ MOV DX,16
+ MUL DX
+ LEA DI,fibtab
+ ADD DI,AX
+ MOV AX,[BP+4]
+ MOV DX,16
+ MUL DX
+ LEA BX,fibtab
+ ADD BX,AX
+ MOV CX,8
+ CLC
+addloop:
+ MOV AX,[SI]
+ ADC AX,[DI]
+ MOV [BX],AX
+ INC SI
+ INC SI
+ INC DI
+ INC DI
+ INC BX
+ INC BX
+ LOOP addloop
+ MOV BX,[BP+4]
+ MOV BYTE PTR computed[BX],1
+ JMP fdone
+fzero:
+ MOV AX,[BP+4]
+ MOV DX,16
+ MUL DX
+ LEA DI,fibtab
+ ADD DI,AX
+ XOR AX,AX
+ MOV CX,8
+fz: MOV [DI],AX
+ ADD DI,2
+ LOOP fz
+ MOV BX,[BP+4]
+ MOV BYTE PTR computed[BX],1
+ JMP fdone
+fone:
+ MOV AX,[BP+4]
+ MOV DX,16
+ MUL DX
+ LEA DI,fibtab
+ ADD DI,AX
+ MOV WORD PTR [DI],1
+ MOV AX,0
+ MOV CX,7
+fo: ADD DI,2
+ MOV [DI],AX
+ LOOP fo
+ MOV BX,[BP+4]
+ MOV BYTE PTR computed[BX],1
+fdone:
+ POP DI
+ POP SI
+ POP DX
+ POP CX
+ POP BX
+ MOV SP,BP
+ POP BP
+ RET
+fibproc ENDP
+print128 PROC NEAR
+ PUSH AX
+ PUSH BX
+ PUSH CX
+ PUSH DX
+ PUSH SI
+ PUSH DI
+ MOV DI,OFFSET tmp128
+ MOV CX,8
+pcopy:
+ MOV AX,[SI]
+ MOV [DI],AX
+ ADD SI,2
+ ADD DI,2
+ LOOP pcopy
+ XOR BX,BX
+ploop:
+ MOV AX,tmp128[0]
+ OR AX,WORD PTR tmp128[2]
+ OR AX,WORD PTR tmp128[4]
+ OR AX,WORD PTR tmp128[6]
+ OR AX,WORD PTR tmp128[8]
+ OR AX,WORD PTR tmp128[10]
+ OR AX,WORD PTR tmp128[12]
+ OR AX,WORD PTR tmp128[14]
+ JNZ pdiv
+ CMP BX,0
+ JE pzero
+ JMP pout
+pzero:
+ MOV DL,'0'
+ MOV AH,02H
+ INT 21H
+ JMP prestore
+pdiv:
+ XOR DX,DX
+ LEA SI,tmp128+14
+ MOV CX,8
+pdiv1:
+ MOV AX,[SI]
+ DIV WORD PTR tenval
+ MOV [SI],AX
+ SUB SI,2
+ LOOP pdiv1
+ PUSH DX
+ INC BX
+ JMP ploop
+pout:
+ CMP BX,0
+ JE prestore
+ POP DX
+ ADD DL,'0'
+ MOV AH,02H
+ INT 21H
+ DEC BX
+ JNZ pout
+prestore:
+ POP DI
+ POP SI
+ POP DX
+ POP CX
+ POP BX
+ POP AX
+ RET
+print128 ENDP
+END main
