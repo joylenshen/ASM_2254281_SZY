@@ -30,5 +30,3 @@ DOSBox 挂载对中文路径支持较差，运行异常时将目录复制至纯�
 .\scripts\check-env.ps1
 .\scripts\run-dosbox.ps1 01_hello-world
 ```
-
-另见 [环境说明.md](环境说明.md)、[执行计划.md](执行计划.md)、[汇编教程.md](汇编教程.md)。
